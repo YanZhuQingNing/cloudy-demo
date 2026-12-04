@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Cloudy
+Comment=Schedule cold-file archives and restore files
+Comment[zh_CN]=管理归档任务和恢复文件
+Exec=cloudy-gui
+Terminal=false
+Categories=Utility;Archiving;

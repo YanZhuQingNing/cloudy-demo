@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+build/
+*.spec
+/dist/
+/quark-directory-test-*/
+/quark-roundtrip-*/
+/cloudy-example/
+vault.key
+cloudy.sqlite3*
+*.cloudy
+worker.log
+.env
