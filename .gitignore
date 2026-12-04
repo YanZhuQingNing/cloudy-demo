@@ -13,3 +13,4 @@ cloudy.sqlite3*
 *.cloudy
 worker.log
 .env
+**/gateway/data/
